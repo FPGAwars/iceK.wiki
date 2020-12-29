@@ -5,7 +5,7 @@
 * Create a blank file named like the folder and the extension .po (example: es_ES.po for Soanish) if it does not exist yet
 * Click on the "update from code" option
 
-## Updating alfter adding new blocks
+## Updating after adding new blocks
 
 If new blocks are needed, you have to update the translate.js file. Execute the following command:
 
