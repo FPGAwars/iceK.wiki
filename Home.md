@@ -2,7 +2,7 @@
 
 * Install the poedit tool
 * Create a folder with your language, if it does not exist already (For examples es_ES)  
-* Create a blank file named like the folder and the extension .po (example: es_ES.po for Soanish) if it does not exist yet
+* Create a blank file named like the folder and the extension .po (example: es_ES.po for Spanish) if it does not exist yet
 * Click on the "update from code" option
 
 ## Updating after adding new blocks
