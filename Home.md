@@ -5,6 +5,7 @@
 * [Introduction](#introduction)  
 * [Examples](#examples)  
   * [Turning on a LED](#turning-on-a-led)  
+  * [Turning on two LEDs](#turning-on-two-leds)  
 
 # Introduction
 
