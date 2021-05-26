@@ -15,6 +15,8 @@
 
 ### Turn on LEDs
 
+Examples on how to use constants for turning LED on and off
+
 #### Example: 01-One-LED
 
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/Alhambra-II/01-One-LED.ice)  
