@@ -3,7 +3,7 @@
 # Contents
 * Introduction
 * Boards
-  * Alhambra II
+  * [Alhambra II](#alhamabra-ii)  
 
 # Introduction
 
