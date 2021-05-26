@@ -4,6 +4,7 @@
 * Introduction
 * [Boards](#boards)  
   * [Alhambra II](#alhambra-ii)  
+    * [Turn on LEDs](#turn-on-leds)  
 
 # Introduction
 
