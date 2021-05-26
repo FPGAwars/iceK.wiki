@@ -9,7 +9,9 @@
 
 # Introduction
 
-# Boards
+# Turning on LEDs
+
+Examples on how to use **constants** for turning LEDs on and off
 
 ## Alhambra II  
 
