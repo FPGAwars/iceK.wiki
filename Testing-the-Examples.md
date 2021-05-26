@@ -20,6 +20,8 @@
 
 The **iceK collection** includes some **examples** for **testing the blocks** with different **boards**. These examples can also be used for testing the boards with icestudio, as the examples are very simple. Therefore, if it is the **first time** you are using icestudio with you board these examples could be a **good starting point**
 
+**Constant are very important!** Specially the **bit constant**! With them we can create our first "hello world" circuit for turning on LEDs!
+
 # Turning on LEDs
 
 Examples on how to use **constants** for turning LEDs on and off
