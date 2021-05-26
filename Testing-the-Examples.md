@@ -5,6 +5,7 @@
 * [Turning ON LEDs](#turning-on-leds)  
   * [Alhambra II](#alhambra-ii)  
     * [Example: 01-One-LED](#example-01-one-led)  
+    * [Example: 02-Two-LEDs](#example-02-two-leds)  
 
 # Introduction
 
