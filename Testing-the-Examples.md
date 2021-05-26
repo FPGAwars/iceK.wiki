@@ -17,7 +17,7 @@ Examples on how to use **constants** for turning LEDs on and off
 
 ## Alhambra II  
 
-Examples for the Alhambra II Board
+Examples for the **Alhambra II Board**
 
 ### Example: 01-One-LED
 
@@ -42,5 +42,13 @@ The LEDs 0 and 1 are turned on
 * **Result**:
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Alhambra-II/Example-01-02-2.png)  
+
+## IceStick
+
+Examples for the **iceStick Board**
+
+### Example: 01-One-LED
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iceStick/Example-01-01-1.png)
 
 TODO
