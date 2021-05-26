@@ -11,6 +11,7 @@
     * [Example: 02-Two-LEDs](#example-02-two-leds-1)  
   * [TinyFPGA](#tinyfpga)  
     * [Example: 01-One-LED](#example-01-one-led-2)  
+    *
  
 
 # Introduction
@@ -91,7 +92,7 @@ Examples for the **iceStick Board**
 
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iceBreaker/01-One-LED.ice)  
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iceBreaker/Example-01-01-1.png)
 
 * **Result**: The LED is turned on
 
