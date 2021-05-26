@@ -3,6 +3,7 @@
 # Contents
 
 * [Introduction](#introduction)  
+* [Examples](#examples)  
 
 # Introduction
 
