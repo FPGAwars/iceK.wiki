@@ -6,6 +6,7 @@
 * [Examples](#examples)  
   * [Turning on a LED](#turning-on-a-led)  
   * [Turning on two LEDs](#turning-on-two-leds)  
+  * [4-bit Generic constant](#4-bit-generic-constant)  
 
 # Introduction
 
