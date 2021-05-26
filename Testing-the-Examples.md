@@ -55,4 +55,8 @@ Examples for the **iceStick Board**
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iceStick/Example-01-01-1.png)
 
+* **Result**: The LED D1 (red) is turned on
+
+
+
 TODO
