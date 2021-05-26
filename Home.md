@@ -18,9 +18,13 @@ You can find some **examples** tested for different boards in the icestudio **Fi
 
 If there is no example for your board, just **open any other example** and click on the **convert button**. Before uploading to your board make sure you have chosen the correct values for the output and inputs pins
 
-These examples are also located in the folder **examples** in this repo
+All the examples are also located in the folder **examples** in this repo
 
-(Screenshot)
+* **Turning on a LED**
+
+The 1-bit constant '1' is used for turning on a LED
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-02.png)
 
 # 
 T
