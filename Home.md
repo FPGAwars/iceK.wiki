@@ -11,7 +11,7 @@
 
 # Introduction
 
-In this collection you will find **constant values** of different sizes, including **Bits**
+In this collection you will find **constant values** of different sizes, including **Bits**, for using in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
 
 These are examples of such constants
 
