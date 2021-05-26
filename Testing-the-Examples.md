@@ -1,4 +1,4 @@
-(image)
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-00.jpg)  
 
 # Contents
 * [Introduction](#introduction)  
