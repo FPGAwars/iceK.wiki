@@ -8,6 +8,10 @@ These are examples of such constants
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-01.svg)
 
+# Examples
 
+You can find some **examples** tested for different boards in the icestudio **File/Examples** menu, once this collection has been **selected** (*Select/Collection/iceK*). These examples are also located in the folder **examples** in this repo
+
+T
 
 TODO
