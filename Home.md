@@ -30,5 +30,8 @@ The 1-bit constant '1' is used for turning on a LED
 
 ## Turning on two LEDs 
 
+The 2-bit constant '3' (11 in binary) is used for turning on two LEDs
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-03.png)
 
 TODO
