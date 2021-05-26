@@ -21,13 +21,13 @@ If there is no example for your board, just **open any other example** and click
 
 All the examples are also located in the folder **examples** in this repo
 
-* **Turning on a LED**
+## Turning on a LED
 
 The 1-bit constant '1' is used for turning on a LED
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-02.png)
 
-# 
-T
+## Turning on two LEDs 
+
 
 TODO
