@@ -59,6 +59,14 @@ Examples for the **iceStick Board**
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iceStick/Example-01-01-2.png)  
 
+### Example: 02-Two-LEDs
+
+* **File**: xxxx
+
+* **Result**: The LEDs D1 and D2 are turned on
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iceStick/Example-01-02-2.png)  
+
 
 
 
