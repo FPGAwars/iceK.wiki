@@ -13,7 +13,7 @@
 
 In this collection you will find **constant values** of different sizes, including **Bits**, for using in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
 
-These are examples of such constants
+These are examples of such constants:
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-01.svg)
 
