@@ -79,7 +79,7 @@ Examples for the **iceStick Board**
 
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/tinyFPGA/01-One-LED.ice)  
 
-![]()
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/TinyFPGA/Example-01-01-1.png)  
 
 * **Result**: The LED is turned on
 
