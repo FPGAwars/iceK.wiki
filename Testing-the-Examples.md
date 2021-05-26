@@ -51,6 +51,8 @@ Examples for the **iceStick Board**
 
 ### Example: 01-One-LED
 
+* **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iceStick/01-One-LED.ice)  
+
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iceStick/Example-01-01-1.png)
 
 TODO
