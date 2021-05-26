@@ -91,6 +91,8 @@ Examples for the **iceStick Board**
 
 ### Example: 01-One-LED
 
+The **LEDs G** and **R** of the iceBreaker board work with **negative logic**. The **constant 0** is used for **turning the LED on** and the **constant 1** por **turning it off**
+
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iceBreaker/01-One-LED.ice)  
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iceBreaker/Example-01-01-1.png)
@@ -99,7 +101,13 @@ Examples for the **iceStick Board**
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iceBreaker/Example-01-01-2.png)  
 
-TODO
+### Example: 02-Two-LEDs
+
+* **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iceBreaker/02-Two-LEDs.ice)  
+
+![]()
+
+* **Result**: The LEDs G and R are turned on
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iceBreaker/Example-01-02-2.png) 
 
