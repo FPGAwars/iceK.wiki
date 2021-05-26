@@ -35,4 +35,16 @@ The 2-bit constant '3' (11 in binary) is used for turning on two LEDs
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-03.png)
 
+## 1-bit Generic constant 
+
+A 1-bit generic constant is used for turning on or off one LED
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-04.png)
+
+## 4-bit Generic constant
+
+A 4-bit generic constant is used for turning on or off four LEDs
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-05.png)
+
 TODO
