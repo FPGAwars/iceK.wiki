@@ -2,4 +2,9 @@
 
 # Introduction
 
+In this collection you will find **constant values** of different sizes, including **Bits**
+
+(Image example)  
+
+
 TODO
