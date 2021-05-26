@@ -16,6 +16,11 @@ These are examples of such constants
 
 You can find some **examples** tested for different boards in the icestudio **File/Examples** menu, once this collection has been **selected** (*Select/Collection/iceK*). These examples are also located in the folder **examples** in this repo
 
+If there is no example for your board, just **open any other example** and click on the **convert button**. Before uploading to your board make sure you have chosen the correct values for the output and inputs pins
+
+(Screenshot)
+
+# 
 T
 
 TODO
