@@ -29,5 +29,9 @@ The LED 0 is turned on
 * **Result**:
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Alhambra-II/Example-01-01.png)  
+
+### Example: 02-Two-LEDs
+
+* **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/Alhambra-II/02-Two-LEDs.ice)  
   
 TODO
