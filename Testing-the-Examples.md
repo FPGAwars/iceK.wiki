@@ -210,11 +210,12 @@ The **LEDs G** and **R** of the iceBreaker board work with **negative logic**. T
 
 * **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iCE40HX8K-Breakout/02-Two-LEDs.ice)  
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCE40HX8K-Breakout/Example-01-02-1.png)  
 
-* **Result**: 
+* **Result**: The LED0 (D9) and LED1 (D8) are turned on
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCE40HX8K-Breakout/Example-01-02-2.png)  
+
 ## Lattice iCE40UP Breakout Board
 
 ### Example: 01-One-LED  
