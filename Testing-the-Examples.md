@@ -252,7 +252,7 @@ For turning the **RGB LED** the **red component** should be **activated** and th
 
 ### Example: 01-One-LED  
 
-* **File**: [01-One-LED.ice]()  
+* **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/Radiona-ULX3S-12F/01-One-LED.ice)  
 
 ![]()  
 
@@ -263,7 +263,7 @@ For turning the **RGB LED** the **red component** should be **activated** and th
 
 ### Example: 02-Two-LEDs  
 
-* **File**: [02-Two-LEDs.ice]()  
+* **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/Radiona-ULX3S-12F/02-Two-LEDs.ice)  
 
 ![]()  
 
