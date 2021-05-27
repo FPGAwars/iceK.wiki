@@ -174,9 +174,9 @@ The **LEDs G** and **R** of the iceBreaker board work with **negative logic**. T
 
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/MyStorm-BlackIce/01-One-LED.ice)  
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/MyStorm-Blackice/Example-01-01-1.png)  
 
-* **Result**: 
+* **Result**: The LED1 (blue) is turned on
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/MyStorm-Blackice/Example-01-01-2.png)  
 
