@@ -130,6 +130,15 @@ The **LEDs G** and **R** of the iceBreaker board work with **negative logic**. T
 
 ### Example: 02-Two-LEDs  
 
+* **File**: [02-Two-LEDs.ice]()  
+
+![]()  
+
+* **Result**: 
+
+![]() 
+
+
 ## Icezum Alhambra
 
 ### Example: 01-One-LED  
