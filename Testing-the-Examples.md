@@ -329,5 +329,23 @@ For turning the **RGB LED** Red, the **red component** should be **activated** a
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCESugar-1.5/Example-01-02-2.png)  
 
+# Testing in another boards
+
+If you want to test the examples in another **boards not mentioned here**, but **supported in Icestudio** just follow these steps:
+
+1. **Select your board** from the **Select/Board** menu
+2. Make sure the **iceK collection is installed** and selected in Icestudio
+3. **Choose an example for another board** from the **File/Examples/01-Turn-on-LEDs menu**
+4. A pop up window will be shown asking you to load the example for board it was designed or **convert it** to the one you have selected. **Click on convert**. In this example, the current selected board is UPDuino v.3.0, and the examples opened was designed for the Alhambra II board:
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Examples-select-1.png)
+
+5. **The example is open** BUT the **output pins** will be in **blank**, with the name **NULL** or with an aleatory chosen pin. This means that you have to **select first which pins** you want to use in your board (every board has different pins, so sometimes it is not possible to automatically convert from one board to another). It should be **done manually by the user**
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Examples-select-2.png)
+
+6. If you do not select the pins, an **error message** will be shown. It is encouraged to always select manually the pins, for the safe side
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Examples-select-3.png)
 
 
