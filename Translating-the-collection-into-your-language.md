@@ -10,5 +10,5 @@ TODO
 Tools:
 
 * https://poeditor.com/
-* icm: Icestudio collection manager
+* icm: Icestudio collection manager: https://pypi.org/project/icm/
 
