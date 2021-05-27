@@ -240,9 +240,9 @@ For turning the **RGB LED** the **red component** should be **activated** and th
 
 ![]()  
 
-* **Result**: 
+* **Result**: The RGB LED is turned yellow because the red and green components are activated
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCE40UP-Breakout/Example-01-02-2.png)  
 
 ## Radiona ULX-12F
 
