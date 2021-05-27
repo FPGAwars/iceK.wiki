@@ -305,11 +305,11 @@ Also the **USB signals** should be set to "0"
 
 ### Example: 01-One-LED  
 
-* **File**: [01-One-LED.ice]()  
+* **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iCESugar-1.5/01-One-LED.ice)  
 
 For turning the **RGB LED** Red, the **red component** should be **activated** and the **Green and blue** components **deactivated**. As the RGB led works with **negative logic**, a **0 bit** should be placed on the red output, and a **1 bit** on the Green and Blue outputs
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCESugar-1.5/Example-01-01-1.png)  
 
 * **Result**: The RGB LED is turned red
 
@@ -318,7 +318,7 @@ For turning the **RGB LED** Red, the **red component** should be **activated** a
 
 ### Example: 02-Two-LEDs  
 
-* **File**: [02-Two-LEDs.ice]()  
+* **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iCESugar-1.5/02-Two-LEDs.ice)  
 
 ![]()  
 
