@@ -7,7 +7,11 @@
 
 ## Introduction  
 
-The **icestudio collections** are prepared to be **translated** into any languajes. Both, the blocks and the examples show their texts in the current selected languaje.
+The **icestudio collections** are prepared to be **translated** into any languajes. Both, the blocks and the examples show their texts in the current selected languaje
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/translation-2.png)
+
+The text are **changed interactively** when another **languajes is selected**, as long as there is a **translation available**
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/translation-01.gif)
 
