@@ -34,6 +34,7 @@
     * [Example: 02-Two-LEDs](#example-02-two-leds-8)  
   * [Fomu](#fomu)  
     * [Example: 01-One-LED](#example-01-one-led-10)  
+    * [Example: 02-Two-LEDs](#example-02-two-leds-9)  
  
 
 # Introduction
