@@ -9,9 +9,7 @@
 
 The **icestudio collections** are prepared to be **translated** into any languajes. Both, the blocks and the examples show their texts in the current selected languaje.
 
-(Animation) 
-
-
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/translation-01.gif)
 
  All the translations are located in the `locale` folder. The file `translation.js` contains all the **English texts** to be translated to the target languaje. For every languaje there exist another folder with the **languaje localization**. For example, the locale for Spanish languaje in Spain es **es_ES**. Inside that folder is located the `.po` file which contains the texts in English and their translations into Spanish
 
