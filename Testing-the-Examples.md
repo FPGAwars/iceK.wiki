@@ -25,7 +25,7 @@
     * [Example: 02-Two-LEDs](#example-02-two-leds-5)  
   * [Lattice-ICE40-HX8K Breakout board](#lattice-ice40-hx8k-breakout-board)  
     * [Example: 01-One-LED](#example-01-one-led-7)  
-    * [Example: 02-Two-LEDs]
+    * [Example: 02-Two-LEDs](#example-02-two-leds-6)  
 
 # Introduction
 
