@@ -15,6 +15,10 @@ The **tools** needed for **translating** are:
 
 * [poeditor](https://poeditor.com/):  Editor for **translating the English texts** and generating a new `.po` file
 
+## Installation
+
+### Poeditor  
+
 TODO
 
 
