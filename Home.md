@@ -21,7 +21,7 @@ These are examples of such constants:
 
 You can find some **examples** tested for different boards in the icestudio **File/Examples** menu, once this collection has been **selected** (*Select/Collection/iceK*). Just **open the example** and **upload** directly to your board
 
-You can see more details on how to test the examples on this section: [Testing the examples](https://github.com/FPGAwars/iceK/wiki/Testing-the-Examples)
+You can see more details on how to test the examples for diferent boards on this section: [Testing the examples](https://github.com/FPGAwars/iceK/wiki/Testing-the-Examples)
 
 All the examples are also located in the folder **examples** in this repo
 
