@@ -133,7 +133,7 @@ The **LEDs G** and **R** of the iceBreaker board work with **negative logic**. T
 
 * **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/Nandland-Go-board/02-Two-LEDs.ice)  
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/NandLand-Go-Board/Example-01-02-1.png)  
 
 * **Result**: The LEDs D1 and D2 are turned on
 
