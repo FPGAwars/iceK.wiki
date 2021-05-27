@@ -225,6 +225,8 @@ The **LEDs G** and **R** of the iceBreaker board work with **negative logic**. T
 
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iCE40UP-Breakout/01-One-LED.ice)  
 
+For turning the **RGB LED** the **red component** should be **activated** and the **green and blue** components **deactivated**. As the RGB led works with **negative logic**, a **0 bit** should be placed on the Red output, and a **1 bit** on the Green and Blue outputs
+
 ![]()  
 
 * **Result**: The RGB LED is turned red
