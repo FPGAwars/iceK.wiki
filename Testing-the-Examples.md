@@ -278,11 +278,15 @@ For turning the **RGB LED** the **red component** should be **activated** and th
 
 ### Example: 01-One-LED  
 
+For turning the **RGB LED** Green, the **green component** should be **activated** and the **red and blue** components **deactivated**. As the RGB led works with **negative logic**, a **0 bit** should be placed on the Gree output, and a **1 bit** on the Red and Blue outputs
+
+Also the **USB signals** should be set to "0"
+
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/Fomu/01-One-LED.ice)  
 
 ![]()  
 
-* **Result**: 
+* **Result**: The RBG LED turns green
 
 ![]()  
 
