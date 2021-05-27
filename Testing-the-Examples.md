@@ -29,6 +29,7 @@
   * [Latice iCE40UP Breakout board](#lattice-ice40up-breakout-board)  
     * [Example: 01-One-LED](#example-01-one-led-8)  
     * [Example: 02-Two-LEDs](#example-02-two-leds-7)  
+ 
 
 # Introduction
 
@@ -244,7 +245,7 @@ For turning the **RGB LED** the **red component** should be **activated** and th
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCE40UP-Breakout/Example-01-02-2.png)  
 
-## Radiona ULX-12F
+## Radiona ULX3S-12F
 
 ### Example: 01-One-LED  
 
