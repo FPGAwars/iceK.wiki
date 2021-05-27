@@ -284,11 +284,11 @@ Also the **USB signals** should be set to "0"
 
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/Fomu/01-One-LED.ice)  
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Fomu/Example-01-01-1.png)  
 
 * **Result**: The RBG LED turns green
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Fomu/Example-01-01-2.png)  
 
 
 ### Example: 02-Two-LEDs  
