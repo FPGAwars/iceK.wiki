@@ -12,6 +12,7 @@ The **icestudio collections** are prepared to be **translated** into any languaj
 The **tools** needed for **translating** are:
 
 * [Icm](https://pypi.org/project/icm/): **Icestudio Collection Manager**. This tools is used for generating a new `translation.js` file with the **English texts** extracted from the **blocks** and **examples** of the collection. It also allow us to **update the Readme file** with the latest blocks, examples and the **percentage of translation** to the different languajes  
+
 * [poeditor](https://poeditor.com/):  Editor for **translating the English texts** and generating a new `.po` file
 
 TODO
