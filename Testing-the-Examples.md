@@ -238,7 +238,7 @@ For turning the **RGB LED** the **red component** should be **activated** and th
 
 * **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iCE40UP-Breakout/02-Two-LEDs.ice)  
 
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCE40UP-Breakout/Example-01-02-2.png)  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCE40UP-Breakout/Example-01-02-1.png)  
 
 * **Result**: The RGB LED is turned yellow because the red and green components are activated
 
