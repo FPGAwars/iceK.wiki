@@ -38,6 +38,7 @@
   * [IceSugar-1.5](#icesugar-15)  
     * [Example: 01-One-LED](#example-01-one-led-11)  
     * [Example: 02-Two-LEDs](#example-02-two-leds-10)  
+* [Testing in another boards](#testing-in-another-boards)  
  
 
 # Introduction
