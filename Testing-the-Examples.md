@@ -325,9 +325,9 @@ For turning the **RGB LED** Red, the **red component** should be **activated** a
 
 ![]()  
 
-* **Result**: 
+* **Result**: The RGB LED turns magenta
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCESugar-1.5/Example-01-02-2.png)  
 
 
 
