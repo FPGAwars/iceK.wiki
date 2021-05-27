@@ -295,11 +295,11 @@ Also the **USB signals** should be set to "0"
 
 * **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/Fomu/02-Two-LEDs.ice)  
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Fomu/Example-01-02-1.png)  
 
 * **Result**: 
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Fomu/Example-01-02-2.png)  
 
 ## iCESugar
 
