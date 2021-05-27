@@ -149,10 +149,11 @@ The **LEDs G** and **R** of the iceBreaker board work with **negative logic**. T
 
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/IceZum-Alhambra/01-One-LED.ice)  
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Icezum-Alhambra/Example-01-01-1.png)  
 
-* **Result**: 
+* **Result**: The LED0 is turned on
 
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Icezum-Alhambra/Example-01-01-2.png)  
 
 ### Example: 02-Two-LEDs  
 
