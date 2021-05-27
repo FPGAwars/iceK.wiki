@@ -1,6 +1,7 @@
 # Contents  
 
-* [Introduction](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language#introduction)  
+* [Introduction](#introduction)  
+* [Tools](#tools)  
 
 ## Introduction  
 
