@@ -323,18 +323,11 @@ For turning the **RGB LED** Red, the **red component** should be **activated** a
 
 * **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iCESugar-1.5/02-Two-LEDs.ice)  
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCESugar-1.5/Example-01-02-1.png)  
 
 * **Result**: The RGB LED turns magenta
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCESugar-1.5/Example-01-02-2.png)  
 
 
-
-  
-
-
-
-
--------
 
