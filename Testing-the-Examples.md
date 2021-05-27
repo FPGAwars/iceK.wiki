@@ -220,18 +220,18 @@ The **LEDs G** and **R** of the iceBreaker board work with **negative logic**. T
 
 ### Example: 01-One-LED  
 
-* **File**: [01-One-LED.ice]()  
+* **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iCE40UP-Breakout/01-One-LED.ice)  
 
 ![]()  
 
-* **Result**: 
+* **Result**: The RGB LED is turned red
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/iCE40UP-Breakout/Example-01-01-2.png)  
 
 
 ### Example: 02-Two-LEDs  
 
-* **File**: [02-Two-LEDs.ice]()  
+* **File**: [02-Two-LEDs.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/iCE40UP-Breakout/02-Two-LEDs.ice)  
 
 ![]()  
 
