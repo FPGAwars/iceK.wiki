@@ -8,7 +8,7 @@ The **icestudio collections** are prepared to be **translated** into any languaj
 
 ## Tools
 
-The **tools** needed for performing the translation are:
+The **tools** needed for **translating** are:
 
 * [](https://pypi.org/project/icm/)
 TODO
