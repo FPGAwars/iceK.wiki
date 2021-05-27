@@ -189,7 +189,7 @@ The **LEDs G** and **R** of the iceBreaker board work with **negative logic**. T
 
 * **Result**: The LED1 (blue) and LED2 (green) are turned on
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/MyStorm-Blackice/Example-01-02-2.png)  
 
 ## Lattice iCE40-HX8K Breakout Board
 
