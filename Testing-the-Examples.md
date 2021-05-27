@@ -254,7 +254,7 @@ For turning the **RGB LED** the **red component** should be **activated** and th
 
 * **File**: [01-One-LED.ice](https://github.com/FPGAwars/iceK/raw/main/examples/01-Turn-on-LEDs/Radiona-ULX3S-12F/01-One-LED.ice)  
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Radiona-ULX3S-12F/Example-01-01-1.png)  
 
 * **Result**: The LED0 (D0) is turned on
 
