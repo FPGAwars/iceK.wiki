@@ -2,6 +2,7 @@
 
 * [Introduction](#introduction)  
 * [Tools](#tools)  
+* [Installation](#installation)  
 
 ## Introduction  
 
