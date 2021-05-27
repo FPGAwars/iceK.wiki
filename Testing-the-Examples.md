@@ -256,9 +256,9 @@ For turning the **RGB LED** the **red component** should be **activated** and th
 
 ![]()  
 
-* **Result**: 
+* **Result**: The LED0 (D0) is turned on
 
-![]()  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Radiona-ULX3S-12F/Example-01-01-2.png)  
 
 
 ### Example: 02-Two-LEDs  
