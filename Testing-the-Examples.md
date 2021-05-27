@@ -301,7 +301,7 @@ Also the **USB signals** should be set to "0"
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Fomu/Example-01-02-2.png)  
 
-## iCESugar
+## iCESugar-1.5
 
 ### Example: 01-One-LED  
 
