@@ -11,6 +11,7 @@
 * [Translations](#translations)  
 * [Organization of the collection](#organization-of-the-collection)  
 * [Creating new constants](#creating-new-constants)  
+* [Contributing to the Collection](#contributing-to-the-collection)  
 
 
 
@@ -127,8 +128,7 @@ You can easily create **new constants** from the current blocks. Just follow the
 
 **NOTE** that this new block has not been saved into the iceK collection. It is available for you to use in your circuits, or copy and paste to other circutis. If you want to save it into some folder, or into another collection, **enter into the block** again and click on **File/Save as**. Select the folder were you want to save it and click on OK. If it was saved in the **block folder** of another collection, it will be available the next time you run icestudio and open that collection. Or you can click on **Tools/Collection/Reload** and it will be available in that collection
 
-TODO
-
 # Contributing to the collection
 
+TODO
 
