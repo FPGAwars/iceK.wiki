@@ -62,11 +62,7 @@ sudo pip3 install -U icm
 
 If you want to translate the collection to another languaje follow these steps:
 
-1. **Clone** the collection repo. For example, for the iceK collection run this command:
-
-```
-git clone https://github.com/FPGAwars/iceK.git
-```
+1. **Fork** the collection repo in your github account and **Clone** it in your computer. You have now a local copy of the collection repo
 
 2. Enter into the **collection main folder**
 
@@ -83,8 +79,17 @@ It will refresh the `translation.js` file with the latest English texts found in
 
 4.** Locate the current .po** for you localization. For example, for the Spanish translation the file is  **locale/es_ES/es_ES.po**
 
-5. **Open the .po file** with the **poedit**
+5. **Open the .po file** with the **poedit** and click on the **update from code** button. It will read the translation.js with the latest texts in English and merge them with the current .po file
 
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/translation-6.png)
+
+6. Work on the translation. Once you finish it, click on the **save button**. The new .po file will be ready
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/translation-7.png)
+
+7. From the collection main folder execute again the command `icm update`. It will generate an updated README.md file 
+
+8. Emit a pull request with you contribution! Thanks! 😀️
 
 TODO
 
