@@ -8,6 +8,7 @@
   * [Turning on two LEDs](#turning-on-two-leds)  
   * [1-bit generic constant](#1-bit-generic-constant)  
   * [4-bit Generic constant](#4-bit-generic-constant)  
+* [Translations](#translations)  
 
 # Introduction
 
