@@ -89,9 +89,16 @@ You can easily create **new constants** from the current blocks. Just follow the
 
 1. **Place a constant** similar to the one you would like to create. Image you want to add the 5-bits constant 31: Select for example the 5-bits 0 constant from Bus/Bus-05/value-0 and place it on a circuit
 
-(Image)
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-01.png)  
 
-2. ff
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-02.png)  
+
+2. Select the block and click on **Edit/Copy** (or press Ctrl-C)
+
+3. Click on **Edit/Clone**. It will create an **indepent** copy of the block
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-03.png)  
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-04.png)  
 
 # Contributing to the collection
 
