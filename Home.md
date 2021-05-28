@@ -12,6 +12,7 @@
 * [Organization of the collection](#organization-of-the-collection)  
 
 
+
 # Introduction
 
 In this collection you will find **constant values** of different sizes, including **Bits**, for using in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
@@ -81,5 +82,17 @@ When you **open** it you will see something like this:
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/organization-3.svg)
 * **locale**: Folder with the English texts and their translation into other languages
 * **wiki**: Images used in this wiki
+
+# Creating new constants
+
+You can easily create **new constants** from the current blocks. Just follow these steps:
+
+1. **Place a constant** similar to the one you would like to create. Image you want to add the 5-bits constant 31: Select for example the 5-bits 0 constant from Bus/Bus-05/value-0 and place it on a circuit
+
+(Image)
+
+2. ff
+
+# Contributing to the collection
 
 
