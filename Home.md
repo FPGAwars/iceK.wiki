@@ -115,6 +115,9 @@ You can easily create **new constants** from the current blocks. Just follow the
 
 7. **Change** the block **description**, **version**, **name** and **icon**. Click on **Edit/Project information** 
 
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-08.png)  
+
+
 TODO
 
 # Contributing to the collection
