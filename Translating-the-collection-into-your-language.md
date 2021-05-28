@@ -4,6 +4,7 @@
 * [Tools](#tools)  
 * [Installation](#installation)  
   * [Poedit](#poedit)  
+  * [icm](#icm)  
 
 ## Introduction  
 
