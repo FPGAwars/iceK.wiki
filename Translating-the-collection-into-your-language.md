@@ -29,9 +29,33 @@ The **tools** needed for **translating** are:
 
 * [poedit](https://poedit.net/):  Editor for **translating the English texts** and generating a new `.po` file
 
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/translation-5.png)
+
 ## Installation
 
 ### Poedit  
+
+You can install **Poedit** directly from its [main page](https://poedit.net/download), for Linux, Mac and Windows
+
+It is also available in the main Linux distributions. For example if you are running Ubuntu 20.04, you can install it with the following command:
+
+```
+sudo apt install poedit
+```
+
+### icm
+
+You need first to install [python 3](https://www.python.org/downloads/). Then you install `icm` with this **command**:
+
+```
+pip install icm
+```
+
+If you are running Ubuntu 20.04 its better to install it with this command:
+
+```
+sudo pip3 install -U icm
+```
 
 TODO
 
