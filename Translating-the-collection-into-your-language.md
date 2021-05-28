@@ -38,7 +38,7 @@ The **tools** needed for **translating** are:
 
 You can install **Poedit** directly from its [main page](https://poedit.net/download), for Linux, Mac and Windows
 
-It is also available in the main Linux distributions. For example if you are running Ubuntu 20.04, you can install it with the following command:
+It is also available in the main Linux distributions. For example if you are running **Ubuntu 20.04**, you can install it with the following command:
 
 ```
 sudo apt install poedit
@@ -52,7 +52,7 @@ You need first to install [python 3](https://www.python.org/downloads/). Then yo
 pip install icm
 ```
 
-If you are running Ubuntu 20.04 its better to install it with this command:
+If you are running **Ubuntu 20.04** its better to install it with this command:
 
 ```
 sudo pip3 install -U icm
