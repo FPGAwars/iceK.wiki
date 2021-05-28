@@ -9,6 +9,7 @@
   * [1-bit generic constant](#1-bit-generic-constant)  
   * [4-bit Generic constant](#4-bit-generic-constant)  
 * [Translations](#translations)  
+* [Organization of the collection](#organization-of-the-collection)  
 
 
 # Introduction
