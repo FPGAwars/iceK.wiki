@@ -71,7 +71,5 @@ When you **open** it you will see something like this:
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/organization-2.png)
 
-(Image)
+  * **TESTs**: This is used by the **collection developer** for testing the different blocks. Everytime a block is added, it should be tested somehow. That tests are in that folder. This is not likely for the standar user, so you can skip it
 
-
-TODO
