@@ -92,6 +92,8 @@ It will refresh the `translation.js` file with the latest English texts found in
 
 8. Emit a pull request with you contribution! Thanks! 😀️
 
+9. Your translation will be available to anyone in the next collection release
+
 TODO
 
 
