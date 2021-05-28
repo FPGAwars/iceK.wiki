@@ -5,6 +5,7 @@
 * [Installation](#installation)  
   * [Poedit](#poedit)  
   * [icm](#icm)  
+* [Steps for translating](#steps-for-translating)  
 
 ## Introduction  
 
