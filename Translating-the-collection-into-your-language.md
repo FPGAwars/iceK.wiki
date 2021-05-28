@@ -17,6 +17,8 @@ The text are **changed interactively** when another **languajes is selected**, a
 
  All the translations are located in the `locale` folder. The file `translation.js` contains all the **English texts** to be translated to the target languaje. For every languaje there exist another folder with the **languaje localization**. For example, the locale for Spanish languaje in Spain es **es_ES**. Inside that folder is located the `.po` file which contains the texts in English and their translations into Spanish
 
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/translation-3.png)
+
 ## Tools
 
 The **tools** needed for **translating** are:
