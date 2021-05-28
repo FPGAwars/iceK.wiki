@@ -73,4 +73,11 @@ When you **open** it you will see something like this:
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/organization-2.png)
 
   * **TESTs**: This is used by the **collection developer** for testing the different blocks. Everytime a block is added, it should be tested somehow. That tests are in that folder. This is not likely for the standar user, so you can skip it
+* **icons**: Here you will find the **SVG files** for the **icons** used in the collection blocks. You can edit them or create new icons from them
+  **block+icon**: Some of the **blocks in SVG**, for using them in your **documentations**. These are some examples:
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/organization-3.svg)
+* **locale**: Folder with the English texts and their translation into other languages
+* **wiki**: Images used in this wiki
+
 
