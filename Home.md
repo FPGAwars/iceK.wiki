@@ -10,6 +10,7 @@
   * [4-bit Generic constant](#4-bit-generic-constant)  
 * [Translations](#translations)  
 
+
 # Introduction
 
 In this collection you will find **constant values** of different sizes, including **Bits**, for using in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
@@ -55,5 +56,22 @@ A 4-bit generic constant is used for turning on or off four LEDs
 The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language)
 
 ![](https://raw.githubusercontent.com/FPGAwars/iceK/main/wiki/images/translation-2.png)
+
+# Organization of the collection
+
+In the collection repo you will find the following folders:
+
+* **blocks**: This is were the **icestudio blocks** are located, with all the elements of the collection, organized by subfolders
+* **examples**: Circuit examples ready to use in Icestudio. Inside this examples there are some **special elements**:
+  * **00-Index.ice**:  Collection **index**. Here you will see some of the more important blocks that the collection contains:
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/organization-1.png)  
+
+When you **open** it you will see something like this:
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/organization-2.png)
+
+(Image)
+
 
 TODO
