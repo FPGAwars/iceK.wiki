@@ -58,6 +58,34 @@ If you are running **Ubuntu 20.04** its better to install it with this command:
 sudo pip3 install -U icm
 ```
 
+## Steps for translating
+
+If you want to translate the collection to another languaje follow these steps:
+
+1. **Clone** the collection repo. For example, for the iceK collection run this command:
+
+```
+git clone https://github.com/FPGAwars/iceK.git
+```
+
+2. Enter into the **collection main folder**
+
+```
+cd iceK
+```
+
+3. **Get the latest English text** from the blocks and examples in the collection
+
+```
+icm update
+```
+It will refresh the `translation.js` file with the latest English texts found in the examples and blocks
+
+4.** Locate the current .po** for you localization. For example, for the Spanish translation the file is  **locale/es_ES/es_ES.po**
+
+5. **Open the .po file** with the **poedit**
+
+
 TODO
 
 
