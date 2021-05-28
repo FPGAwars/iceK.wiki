@@ -111,7 +111,11 @@ You can easily create **new constants** from the current blocks. Just follow the
 
 6. **Write the new value* for the constant. In this example we will use the value 31
 
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/new-blocks-07.png)  
 
+7. **Change** the block **description**, **version**, **name** and **icon**. Click on **Edit/Project information** 
+
+TODO
 
 # Contributing to the collection
 
