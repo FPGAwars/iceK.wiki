@@ -49,4 +49,10 @@ A 4-bit generic constant is used for turning on or off four LEDs
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-05.png)
 
+# Translations
+
+The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language)
+
+![](https://raw.githubusercontent.com/FPGAwars/iceK/main/wiki/images/translation-2.png)
+
 TODO
