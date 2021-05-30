@@ -202,5 +202,9 @@ You can easily create **new constants** from the current blocks. Just follow the
 
 # Contributing to the collection
 
+Contributions are welcome! 😀️
+
+
+
 TODO
 
