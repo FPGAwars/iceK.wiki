@@ -95,6 +95,22 @@ And also in the **collection manager**:
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-11.png)
 
+# Using the collection
+
+In this collection there are two types of blocks: The **generic constants** and the **normal constants**
+
+## Generic constants
+
+The generic constants are represented by the `k` symbol. They have one parameter for giving them a value. For example, this is the 1-bit generic constant. You can write 0 or 1 as a parameter
+
+(image)
+
+And this is the 8-bits generic constant, with a value of 255. The value can be set in binary, hexadecimal or decimal:
+
+(image)
+
+(TODO)
+
 # Examples
 
 You can find some **examples** tested for different boards in the icestudio **File/Examples** menu, once this collection has been **selected** (*Select/Collection/iceK*). Just **open the example** and **upload** directly to your board
