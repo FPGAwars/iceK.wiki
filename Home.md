@@ -204,9 +204,13 @@ You can easily create **new constants** from the current blocks. Just follow the
 
 Contributions are welcome! 😀️
 
-If you have created your own constants for your circuits, it would be great if you **share them** with the **community**. Or maybe you can contribute by **translating the collection into your language**
+You can contribute in different manners:
 
-These are the steps to follow for contributing:
+* **Adding new constants**. Maybe you would like to add the constants you need for your circuits and **share them** with the **community**
+* **Translating** the collection to your language
+* **Migrating** the examples to more boards
+
+These are the **steps to follow** for contributing:
 
 1. Fork the icek repo into your github account
 2. Clone it to your computer
@@ -218,8 +222,8 @@ These are the steps to follow for contributing:
 
 ## Important!
 
-* **The main language is English**: Create all your blocks and examples in English (the English text should be inside de .ice files). Then translate it to your local language (if you like), following the instructions mentioned here:  
+* **The main language is English**: Create all your blocks and examples in English (the English text should be inside de .ice files). Then translate it to your local language (if you like), following the instructions mentioned here: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language)  
 
+* The iceK collection is ONLY FOR CONSTANTs. If you want to contribute with other type of blocks, do it in its corresponding collection (iceGate, iceMux, iceRegs....)
 
-TODO
 
