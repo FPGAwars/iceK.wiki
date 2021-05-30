@@ -63,6 +63,26 @@ If you enter into the `.icestudio/collections` folder you will see the installed
 
 ## Other uses: Installation in another folder  
 
+You can install the collections in another folders. These are called **external collections**. They allow us to use collections cloned directly from a github a repo, so that you can use them, add new blocks and contribute
+
+The first step for using **external collection** is configuring the folder in which they will be placed. You can do this from the **Edit/Preferences/External Collections** Menu
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-07.png)
+
+Write down the **absolute path** for storing the Collections and **click on OK**
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-08.png)
+
+Now you can place in that folder all the **external collections** you want. Either uncompresing the ZIP files, or cloning the collections from a repo. For example, you can clone the latest iceK version from the repo:
+
+```
+obijuan@Hoth:~/Develop/Collections$ git clone https://github.com/FPGAwars/iceK
+```
+
+Every time icestudio starts, I will read the external collections from that folder. If icestudio is already started, you can update the external collection just by clicking on the **Tools/Collections/Reload**
+
+
+
 TODO
 
 # Examples
