@@ -214,7 +214,7 @@ These are the **steps to follow** for contributing:
 
 1. Fork the icek repo into your github account
 2. Clone it to your computer
-3. Install the collection as an external collection, so that you can access it from icestudio ( See: [Other uses: External collection](#other-uses-external-collections)  )
+3. Install the collection as an external collection, so that you can access it from icestudio (See: [Other uses: External collection](#other-uses-external-collections))
 4. Create your own constant (See [Creating new constants](#creating-new-constants))  
 5. Save it click on **Tools/Collection/Reload** for using it and testing it
 6. Commit and push to your repo
