@@ -23,6 +23,10 @@ These are examples of such constants:
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-01.svg)
 
+# Installation in Icestudio  
+
+The **collections** are a groups of folders containing blocks, examples, translation and images compressed into a **.ZIP file**. You can learn more about this organización in the section: [Organization of the collections](#organization-of-the-collection)
+
 # Examples
 
 You can find some **examples** tested for different boards in the icestudio **File/Examples** menu, once this collection has been **selected** (*Select/Collection/iceK*). Just **open the example** and **upload** directly to your board
