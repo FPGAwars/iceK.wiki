@@ -7,6 +7,7 @@
   * [Normal use: Standard installation](#normal-use-standard-installation)  
   * [Other uses: External collection](#other-uses-external-collections)  
 * [Using the collection](#using-the-collection)  
+  * [Generic constants](#generic-constants)  
 * [Examples](#examples)  
   * [Turning on a LED](#turning-on-a-led)  
   * [Turning on two LEDs](#turning-on-two-leds)  
