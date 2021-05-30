@@ -57,6 +57,10 @@ In the standard installation the collection is placed in the `.icestudio/collect
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-05.png)  
 
+You can also access to the collections using the **Colection manager**
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/installation-10.gif)
+
 If you enter into the `.icestudio/collections` folder you will see the installed collection (iceK-0.1.0):
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-06.png)
