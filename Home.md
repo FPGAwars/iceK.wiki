@@ -48,6 +48,9 @@ In the standard installation the collection is placed in the `.icestudio/collect
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-03.png)
 
+5. The collection is installed! You can select it from the **Select/Collection** Menu
+
+(Image)
 
 # Examples
 
