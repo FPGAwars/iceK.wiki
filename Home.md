@@ -101,15 +101,23 @@ In this collection there are two types of blocks: The **generic constants** and 
 
 ## Generic constants
 
-The generic constants are represented by the `k` symbol. They have one parameter for giving them a value. For example, this is the 1-bit generic constant. You can write 0 or 1 as a parameter
+The generic constants are represented by the `k` symbol. They have one parameter for giving them a value. For example, this is the **1-bit generic constant**. You can write 0 or 1 as a parameter
 
-(image)
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Using-icek-01.png)  
 
-And this is the 8-bits generic constant, with a value of 255. The value can be set in binary, hexadecimal or decimal:
+And this is the ****8-bits generic constant, with a value of **255**. The value can be set in binary, hexadecimal or decimal:
 
-(image)
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Using-icek-02.png)  
 
-(TODO)
+## Normal constants
+
+The normal constants are blocks with a given value (that cannot be changed). For example, this is the **2-bits contant value 3**
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Using-icek-03.png)
+
+All the normal constants are created from a generic constant, giving its value to the parameters. If you go inside the 2-bits constant value 3 this is what you will see:
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Using-icek-04.png)
 
 # Examples
 
