@@ -33,10 +33,10 @@ To install the **iceK** collection you can **download the ZIP file** from the [l
 
 ## Normal use: standard installation
 
-In the standard installation the collection is placed in the `.icestudio/collections/` folder inside your HOME folder. For installing it from icestudio follow these steps:
+In the standard installation the collection is placed in the `.icestudio/collections/` folder inside your HOME folder. For installing it from icestudio **follow these steps**:
 
-1. Download the collection **.ZIP file**. For example **iceK-main.zip** (latest) or **iceK-0.1.0.zip** (stable)  
-2. From icestudio click on the **Tools/Collection/Add Menu**:
+1. **Download** the collection **.ZIP file**. For example **iceK-main.zip** (latest) or **iceK-0.1.0.zip** (stable)  
+2. From **icestudio** click on the **Tools/Collection/Add** Menu:
 
 (Image)
 
