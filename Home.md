@@ -38,9 +38,7 @@ In the standard installation the collection is placed in the `.icestudio/collect
 1. **Download** the collection **.ZIP file**. For example **iceK-main.zip** (latest) or **iceK-0.1.0.zip** (stable)  
 2. From **icestudio** click on the **Tools/Collection/Add** Menu:
 
-(Image)
-
-
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-01.png)  
 
 
 # Examples
