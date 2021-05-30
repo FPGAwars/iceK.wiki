@@ -60,6 +60,10 @@ If you enter into the `.icestudio/collections` folder you will see the installed
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-06.png)
 
+## Other uses: Installation in another folder  
+
+TODO
+
 # Examples
 
 You can find some **examples** tested for different boards in the icestudio **File/Examples** menu, once this collection has been **selected** (*Select/Collection/iceK*). Just **open the example** and **upload** directly to your board
