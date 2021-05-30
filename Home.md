@@ -81,7 +81,11 @@ obijuan@Hoth:~/Develop/Collections$ git clone https://github.com/FPGAwars/iceK
 
 Every time icestudio starts, I will read the external collections from that folder. If icestudio is already started, you can update the external collection just by clicking on the **Tools/Collections/Reload**
 
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-09.png)
 
+In the **Select/Collection** Menu you will see all the installed collections, either internal or external:
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-10.png)
 
 TODO
 
