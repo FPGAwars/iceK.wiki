@@ -44,6 +44,10 @@ In the standard installation the collection is placed in the `.icestudio/collect
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-02.png)
 
+4. **Write the name** you want for the collection (or leave the default) and **click on OK**
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-03.png)
+
 
 # Examples
 
