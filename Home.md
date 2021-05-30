@@ -3,6 +3,7 @@
 # Contents
 
 * [Introduction](#introduction)  
+* [Installation in Icestudio](#installation-in-icestudio)  
 * [Examples](#examples)  
   * [Turning on a LED](#turning-on-a-led)  
   * [Turning on two LEDs](#turning-on-two-leds)  
