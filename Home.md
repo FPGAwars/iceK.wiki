@@ -5,6 +5,7 @@
 * [Introduction](#introduction)  
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Normal use: Standard installation](#normal-use-standard-installation)  
+  * [Other uses: Instalattion in another folder](#other-uses-installation-in-another-folder)  
 * [Examples](#examples)  
   * [Turning on a LED](#turning-on-a-led)  
   * [Turning on two LEDs](#turning-on-two-leds)  
