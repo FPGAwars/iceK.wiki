@@ -5,7 +5,7 @@
 * [Introduction](#introduction)  
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Normal use: Standard installation](#normal-use-standard-installation)  
-  * [Other uses: Instalattion in another folder](#other-uses-installation-in-another-folder)  
+  * [Other uses: External collection](#other-uses-installation-in-another-folder)  
 * [Examples](#examples)  
   * [Turning on a LED](#turning-on-a-led)  
   * [Turning on two LEDs](#turning-on-two-leds)  
@@ -65,7 +65,7 @@ If you enter into the `.icestudio/collections` folder you will see the installed
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-06.png)
 
-## Other uses: Installation in another folder  
+## Other uses: External collections
 
 You can install the collections in another folders. These are called **external collections**. They allow us to use collections cloned directly from a github a repo, so that you can use them, add new blocks and contribute
 
@@ -204,6 +204,14 @@ You can easily create **new constants** from the current blocks. Just follow the
 
 Contributions are welcome! 😀️
 
+If you have created your own constants for your circuits, it would be great if you **share them** with the **community**. Or maybe you can contribute by **translating the collection into your language**
+
+These are the steps to follow for contributing:
+
+1. Fork the icek repo into your github account
+2. Clone it to your computer
+3. Install the collection as an external collection, so that you can access it from icestudio ()
+4. 
 
 
 TODO
