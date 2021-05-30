@@ -40,6 +40,10 @@ In the standard installation the collection is placed in the `.icestudio/collect
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-01.png)  
 
+3. **Select** the .ZIP file with the collection and click on **Open**
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-02.png)
+
 
 # Examples
 
