@@ -28,7 +28,11 @@ These are examples of such constants:
 
 The **collections** are a groups of folders containing blocks, examples, translation and images compressed into a **.ZIP file**. You can learn more about this organization on this wiki section: [Organization of the collections](#organization-of-the-collection)  
 
-To install the **iceK** collection you can download this ZIP file from the [latest release](https://github.com/FPGAwars/iceK/releases) (click on Sorce code (zip)). Or if you want to have the latest changes, get the ZIP directly from the repository (main branch): [icek-main.zip](https://github.com/FPGAwars/iceK/archive/refs/heads/main.zip)  
+To install the **iceK** collection you can **download the ZIP file** from the [latest release](https://github.com/FPGAwars/iceK/releases) (click on Sorce code (zip)). Or if you want to have the latest changes, get the ZIP directly from the repository (main branch): [icek-main.zip](https://github.com/FPGAwars/iceK/archive/refs/heads/main.zip). You can also **clone the repo** and use the collection from there, or **fork the repo** and **clone it** if you want to **contribuite**
+
+## Normal use: standard installation
+
+
 
 # Examples
 
