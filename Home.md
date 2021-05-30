@@ -8,6 +8,7 @@
   * [Other uses: External collection](#other-uses-external-collections)  
 * [Using the collection](#using-the-collection)  
   * [Generic constants](#generic-constants)  
+  * [Normal constants](#normal-constants)
 * [Examples](#examples)  
   * [Turning on a LED](#turning-on-a-led)  
   * [Turning on two LEDs](#turning-on-two-leds)  
@@ -107,7 +108,7 @@ The generic constants are represented by the `k` symbol. They have one parameter
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Using-icek-01.png)  
 
-And this is the ****8-bits generic constant, with a value of **255**. The value can be set in binary, hexadecimal or decimal:
+And this is the **8-bits generic constant**, with a value of **255**. The value can be set in binary, hexadecimal or decimal:
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Using-icek-02.png)  
 
