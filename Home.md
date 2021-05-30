@@ -91,7 +91,9 @@ In the **Select/Collection** Menu you will see all the installed collections, ei
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-10.png)
 
-TODO
+And also in the **collection manager**:
+
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Installation-11.png)
 
 # Examples
 
