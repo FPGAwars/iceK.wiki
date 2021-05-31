@@ -19,7 +19,9 @@ All the documentation is in English, except these videos which are in Spanish
 [![Click to see the youtube video](http://img.youtube.com/vi/UWahee_PGdI/0.jpg)](https://www.youtube.com/watch?v=UWahee_PGdI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=54)
 
 
-## Video 4: xxxxxx
+## Video 4: Contribute! Translations and contributions
+
+[![Click to see the youtube video](http://img.youtube.com/vi/d2TYzbEF7zI/0.jpg)](https://www.youtube.com/watch?v=d2TYzbEF7zI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=55)
 
 # Contents
 
