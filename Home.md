@@ -4,15 +4,19 @@
 
 All the documentation is in English, except these videos which are in Spanish
 
-## Video 1: Installing the iceK collection in icestudio
-
 **Click** on the images to see the **videos in Youtube**
+
+## Video 1: Installing the iceK collection in icestudio
 
 [![Click to see the youtube video](http://img.youtube.com/vi/s3JRc4vwrPA/0.jpg)](https://www.youtube.com/watch?v=s3JRc4vwrPA&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=52)
 
-## Video 2: zzzzzz
+## Video 2: Using the constants
+
+[![Click to see the youtube video](http://img.youtube.com/vi/ZfyAThluieU/0.jpg)](https://www.youtube.com/watch?v=ZfyAThluieU&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=54)
 
 ## Video 3: zzzzzzzz
+
+## Video 4: xxxxxx
 
 # Contents
 
