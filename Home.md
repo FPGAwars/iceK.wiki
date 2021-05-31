@@ -1,5 +1,17 @@
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/Logo/iceK-collection-github.png)
 
+# Youtube Videos
+
+All the documentation is in English, except these videos which are in Spanish
+
+## Video 1: Installing the iceK collection in icestudio
+
+[![Click to see the youtube video](http://img.youtube.com/vi/s3JRc4vwrPA/0.jpg)](https://www.youtube.com/watch?v=s3JRc4vwrPA&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=52)
+
+## Video 2: zzzzzz
+
+## Video 3: zzzzzzzz
+
 # Contents
 
 * [Introduction](#introduction)  
