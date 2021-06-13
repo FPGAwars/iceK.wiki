@@ -1,3 +1,5 @@
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/Logo/iceK-banner.png)  
+
 # Contents  
 
 * [Introduction](#introduction)  
@@ -94,6 +96,8 @@ It will refresh the `translation.js` file with the latest English texts found in
 
 9. Your translation will be available to anyone in the next collection release
 
-TODO
+-------
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)
+
 
 
