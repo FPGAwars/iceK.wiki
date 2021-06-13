@@ -97,7 +97,7 @@ It will refresh the `translation.js` file with the latest English texts found in
 9. Your translation will be available to anyone in the next collection release
 
 -------
-![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)
+[![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
 
 
 
