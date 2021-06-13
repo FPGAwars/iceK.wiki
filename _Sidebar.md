@@ -1,4 +1,6 @@
-[Home page](https://github.com/FPGAwars/iceK/wiki)  
+### [Home page](https://github.com/FPGAwars/iceK/wiki)  
+
+### [ICESTUDIO](https://github.com/FPGAwars/icestudio/wiki)  
 
 # iceK Collection
 
