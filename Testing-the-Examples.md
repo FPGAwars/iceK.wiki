@@ -1,3 +1,6 @@
+![](https://github.com/FPGAwars/iceK/raw/main/wiki/Logo/iceK-banner.png)  
+------
+
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/intro-00.jpg)  
 
 # Contents
@@ -349,4 +352,6 @@ If you want to test the examples in another **boards not mentioned here**, but *
 
 ![](https://github.com/FPGAwars/iceK/raw/main/wiki/images/Examples-select-3.png)
 
+-------
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)
 
