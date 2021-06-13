@@ -1,4 +1,4 @@
-![](https://github.com/FPGAwars/iceK/raw/main/wiki/Logo/iceK-banner.png)  
+[![](https://github.com/FPGAwars/iceK/raw/main/wiki/Logo/iceK-banner.png)](https://github.com/FPGAwars/iceK/wiki) 
 
 # Contents  
 
