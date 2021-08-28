@@ -80,7 +80,7 @@ icm update
 ```
 It will refresh the `translation.js` file with the latest English texts found in the examples and blocks
 
-4.** Locate the current .po** for you localization. For example, for the Spanish translation the file is  **locale/es_ES/es_ES.po**
+4.**Locate the current .po** for you localization. For example, for the Spanish translation the file is  **locale/es_ES/es_ES.po**
 
 5. **Open the .po file** with the **poedit** and click on the **update from code** button. It will read the translation.js with the latest texts in English and merge them with the current .po file
 
