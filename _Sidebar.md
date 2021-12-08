@@ -6,3 +6,8 @@
 
 * [Testing the Examples](https://github.com/FPGAwars/iceK/wiki/Testing-the-Examples)  
 * [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language)  
+
+# Collections
+
+* [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
+* [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses 
