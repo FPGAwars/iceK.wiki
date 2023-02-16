@@ -15,5 +15,6 @@
 * [IceGates](https://github.com/FPGAwars/iceGates/wiki): Logic gates  
 * [IceMux](https://github.com/FPGAwars/iceMux/wiki): Muxes and Demuxes  
 * [IceCoders](https://github.com/FPGAwars/iceCoders/wiki): Binary Encoders and Decoders  
-* [IceFF](https://github.com/FPGAwars/iceFF/wiki): Flip-Flops
+* [IceFF](https://github.com/FPGAwars/iceFF/wiki): Flip-Flops  
+* [IceRegs](https://github.com/FPGAwars/iceRegs/wiki): Registers  
 
