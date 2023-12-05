@@ -17,4 +17,5 @@
 * [IceCoders](https://github.com/FPGAwars/iceCoders/wiki): Binary Encoders and Decoders  
 * [IceFF](https://github.com/FPGAwars/iceFF/wiki): Flip-Flops  
 * [IceRegs](https://github.com/FPGAwars/iceRegs/wiki): Registers  
+* [IceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Shift registers  
 
